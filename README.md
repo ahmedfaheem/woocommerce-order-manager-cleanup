@@ -16,4 +16,4 @@ Install: zip the folder `woocommerce-order-manager-cleanup`, upload via Plugins 
 ## Notes
 - The cutoff is today 00:00 (WP timezone) minus N months. It is stable all day, which ties the export to the delete.
 - CSV: UTF-8 BOM, one row per order item (order data repeats on each row). CommissionState is read from order meta `CommissionState` / `_CommissionState` / `commission_state`.
-- Exports are stored in `uploads/womc-exports/` (direct access blocked) and purged after 7 days.
+- Exports are stored in `uploads/womc-exports/` (direct access blocked). They are not purged automatically.

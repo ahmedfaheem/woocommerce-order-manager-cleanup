@@ -33,13 +33,6 @@ class WOMC_Exporter {
 		if ( ! file_exists( $dir . '.htaccess' ) ) {
 			file_put_contents( $dir . '.htaccess', "Order deny,allow\nDeny from all\n<IfModule mod_authz_core.c>\nRequire all denied\n</IfModule>\n" );
 		}
-		// Purge exports older than 7 days (keep the one referenced by last export).
-		$last = get_option( self::LAST_OPTION, array() );
-		foreach ( (array) glob( $dir . 'orders-*.csv' ) as $f ) {
-			if ( ( empty( $last['file'] ) || basename( $f ) !== $last['file'] ) && filemtime( $f ) < time() - WEEK_IN_SECONDS ) {
-				@unlink( $f ); // phpcs:ignore
-			}
-		}
 		return $dir;
 	}
 
