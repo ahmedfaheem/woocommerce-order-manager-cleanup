@@ -1,0 +1,6 @@
+.womc-card{background:#fff;border:1px solid #c3c4c7;border-radius:4px;padding:12px 20px;margin:16px 0;max-width:900px}
+.womc-danger{border-left:4px solid #d63638}
+.womc-bar{background:#e0e0e0;border-radius:4px;height:20px;margin:12px 0;overflow:hidden}
+.womc-bar span{display:block;height:100%;width:0;background:#2271b1;transition:width .2s}
+.womc-danger .womc-bar span{background:#d63638}
+.womc .ok{color:#00a32a}.womc .bad{color:#d63638}
